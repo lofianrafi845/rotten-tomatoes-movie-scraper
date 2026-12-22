@@ -30,7 +30,7 @@ This notebook demonstrates automated multi-page HTML retrieval, DOM parsing, whi
 ## Project Structure
 
 ```text
-Scraping-Rotten-Tomatoes/
+rotten-tomatoes-movie-scraper/
 ├── scraping.ipynb   # Multi-page scraping & DataFrame cleaning notebook
 ├── .gitignore
 └── README.md
@@ -42,8 +42,8 @@ Scraping-Rotten-Tomatoes/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lofianrafi845/Scraping-Rotten-Tomatoes.git
-   cd Scraping-Rotten-Tomatoes
+   git clone https://github.com/lofianrafi845/rotten-tomatoes-movie-scraper.git
+   cd rotten-tomatoes-movie-scraper
    ```
 
 2. **Install dependencies**
